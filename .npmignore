@@ -1,0 +1,25 @@
+# keep the package small on npm — only ship build output + docs
+src/
+**/__tests__/
+**/*.test.ts
+**/*.spec.ts
+**/*.e2e.test.ts
+
+# configs
+tsconfig.json
+tsup.config.ts
+vitest.config.ts
+.eslintrc*
+eslint.config.*
+
+# repo / dev metadata
+.gitignore
+.npmignore
+.editorconfig
+.github/
+.vscode/
+.idea/
+coverage/
+*.log
+.env
+.env.*

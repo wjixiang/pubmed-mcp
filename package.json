@@ -1,0 +1,72 @@
+{
+  "name": "@wjx/bibliography-search",
+  "version": "1.0.0",
+  "description": "PubMed web-scraping library: search by pattern, fetch article details, extract authors/affiliations/references via axios + cheerio.",
+  "type": "module",
+  "license": "MIT",
+  "author": "wjx <noreply@example.com>",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "pubmed-mcp": "./dist/mcp/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "start:mcp": "node dist/mcp/index.js",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:unit": "vitest run --exclude '**/*.e2e.test.ts' --passWithNoTests",
+    "test:e2e": "vitest run src/pubmed/__tests__/date-filter.e2e.test.ts src/pubmed/__tests__/pubmed.e2e.test.ts",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "pubmed",
+    "ncbi",
+    "bibliography",
+    "scraping",
+    "cheerio",
+    "axios",
+    "literature"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "axios": "^1.12.2",
+    "cheerio": "^1.0.0",
+    "zod": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wjx/bibliography-search.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wjx/bibliography-search/issues"
+  },
+  "homepage": "https://github.com/wjx/bibliography-search#readme"
+}
